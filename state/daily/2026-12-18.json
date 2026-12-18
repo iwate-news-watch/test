@@ -1,0 +1,1076 @@
+{
+ "date": "2026-12-18",
+ "first_run": false,
+ "last_fetched": "21:00",
+ "municipalities": [
+  {
+   "errors": [],
+   "name": "盛岡市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "都南つどいの森「大人のあかばやし探検隊・カラマツ林内ボブスレーとコース作り」",
+     "url": "https://www.city.morioka.iwate.jp/kanko_sports_bunka/taiken/events/1036879/1040000.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "第8回もりおか歴史文化館自由研究コンクール作品展",
+     "url": "https://www.city.morioka.iwate.jp/kanko_sports_bunka/geijutsu/events/1036895/1028669.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "もりおか歴史文化館 テーマ展「盛岡藩士大島家と日新堂」",
+     "url": "https://www.city.morioka.iwate.jp/kanko_sports_bunka/geijutsu/events/1036895/1028442.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "宮古市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "大船渡市",
+   "new": [
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "大船渡市立小・中学校適正規模等検討委員会（令和８年度）",
+     "url": "https://www.city.ofunato.iwate.jp/archive/p20261216120142"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "世界の椿館・碁石との共通入館券の料金が変わります",
+     "url": "https://www.city.ofunato.iwate.jp/archive/p20261215102332"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "2027年「吉浜のスネカ」関連行事の日程について",
+     "url": "https://www.city.ofunato.iwate.jp/archive/p20261203151132"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [
+    "https://www.city.hanamaki.iwate.jp/news.rss: HTTPError: 403 Client Error: Forbidden for url: https://www.city.hanamaki.iwate.jp/news.rss"
+   ],
+   "name": "花巻市",
+   "new": [],
+   "record_only": false,
+   "status": "error"
+  },
+  {
+   "errors": [],
+   "name": "北上市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "仙台出入国在留管理局による無料相談会（一関）が開催されます",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/chiikidukurika/tayouseishakaisuishin/kokusai/30402.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "[お知らせ] 市ブランドサイト「きたかみリズム」公開停止について",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/toshipromotionka/toshibrandsenryakukakari/1_1/30403.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "企業向け研修会を開催しませんか ～育児・介護休業法、ワーク・ライフ・バランスなど～",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/chiikidukurika/tayouseishakaisuishin/3_1/1/22209.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "2026年北上市 市勢10大ニュース",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/toshipromotionka/kohocommunicationgakari/2/1/30398.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "第15回 きたかみ地域教育力向上フォーラム開催のお知らせ",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/shogaigakushubunkaka/shogaigakushugakari/oshirase/24322.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "不正アクセスによる「ルクミー」の個人情報の流出に関して",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/kosodateshienka/hoiku/30399.html"
+    },
+    {
+     "date": "2026-12-12",
+     "fetched_at": "21:00",
+     "title": "鬼の館冬休みイベント、工作ワークショップのお知らせ",
+     "url": "https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/oninoyakata/25802.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "久慈市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [
+    "https://www.city.tono.iwate.jp/rss.xml: HTTPError: 404 Client Error: Not Found for url: https://www.city.tono.lg.jp/rss.xml"
+   ],
+   "name": "遠野市",
+   "new": [],
+   "record_only": false,
+   "status": "error"
+  },
+  {
+   "errors": [],
+   "name": "一関市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "日本のお正月を楽しもう！",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215184316"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "日本料理教室",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215185622"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "にほんごきょうしつ",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215181548"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "外国から来たこどものためのにほんご教室",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215182027"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "I can にほんご",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215183502"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "いきいき・かみかみ百歳体操",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217110952"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "室根図書館「図書館活用相談会」",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217111142"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "室根図書館おはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217111935"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "男の料理教室",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217112335"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "子ども土曜塾「小正月行事」",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217113058"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "令和９年室根地域新年交賀会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217114306"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "子ども土曜塾「親子で巨大のり巻きづくり教室」",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217114750"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "異文化交流「お正月遊び交流会」",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217115148"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "いわておかえりキャンペーン実施中！",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215142056"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "川崎図書館 テントのおはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217082934"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "川崎図書館 赤ちゃんおはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261217084224"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "【年末年始】一関市市営バス、廃止路線代替バス、デマンド型乗合タクシーの運行について",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/contents-112117"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "リメイク教室「ひな飾りつくり」",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261112154832"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "おはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215152631"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "おはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215152928"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "乳幼児向けおはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215153054"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "小学生向けおはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215154139"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "おはなし会",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261215153306"
+    },
+    {
+     "date": "2026-12-11",
+     "fetched_at": "21:00",
+     "title": "資産税課の公示送達",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20260612151957"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "陸前高田市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "釜石市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "【消費者庁】スクイーズによる事故にご注意ください",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026121600064/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "【図書館】年末年始の休館日のお知らせ",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026121600026/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "令和8年12月入札結果",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026121000048/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "令和8年度第2回釜石市学校給食センター運営委員会開催結果",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026121000031/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "献血日程",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026120400054/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "【令和9年1月23日(土)開催】SOMPOボールゲームフェスタ in 釜石",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026112800015/"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "【12/20パブリックビューイング】日本製鉄釜石シーウェイブス vs 丸和MOMOTARO’S成田【シープラザ釜石】",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026121500050/"
+    },
+    {
+     "date": "2026-06-12",
+     "fetched_at": "21:00",
+     "title": "釜石市暮らしお試し移住パック”かまくら”",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026052000032/"
+    },
+    {
+     "date": "2025-04-18",
+     "fetched_at": "21:00",
+     "title": "【再募集・2事業者程度】令和8年度釜石市がんばる中小企業応援事業補助金",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2025041500027/"
+    },
+    {
+     "date": "2023-12-09",
+     "fetched_at": "21:00",
+     "title": "いわて消防団応援の店",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2023120700085/"
+    },
+    {
+     "date": "2023-12-08",
+     "fetched_at": "21:00",
+     "title": "社会資本整備総合交付金（都市公園・緑地等事業）",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2023120700030/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "二戸市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "市民からの意見集約の状況",
+     "url": "http://www.city.ninohe.lg.jp/info/4641"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "二戸市職員採用情報について",
+     "url": "http://www.city.ninohe.lg.jp/info/268"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "農地利用最適化推進委員の推薦及び応募状況の最終公表について",
+     "url": "http://www.city.ninohe.lg.jp/info/4756"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "二戸市国民健康保険診療所条例の一部を改正する条例（案）にかかるパブリックコメント実施について",
+     "url": "http://www.city.ninohe.lg.jp/info/4750"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "八幡平市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "八幡平市博物館だより第4号",
+     "url": "https://www.city.hachimantai.lg.jp/site/hachimantaisihakubutsukan/33319.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "シーハイルだより5",
+     "url": "https://www.city.hachimantai.lg.jp/site/hachimantaisihakubutsukan/33205.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "市長日程（12月21日から12月27日まで）",
+     "url": "https://www.city.hachimantai.lg.jp/site/shicho/33333.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "高病原性鳥インフルエンザについて",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/nourin/25811.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "収支内訳書等作成相談会を開催します",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/zeimuka/32982.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "償却資産（固定資産税）の申告が始まります",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/zeimuka/25457.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "令和8年12月17日行政連絡員配布文書等",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/machi/33325.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "陸上自衛隊岩手山演習場等における12月後半訓練予定を更新しました",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/bouan/33226.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "玄米や精米を取り扱う皆さまへ 届出はお済みですか？",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/nourin/33275.html"
+    },
+    {
+     "date": "2026-12-14",
+     "fetched_at": "21:00",
+     "title": "【国スポ】国スポで売店を出店する業者を募集中",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/bunkasports/33323.html"
+    },
+    {
+     "date": "2026-11-06",
+     "fetched_at": "21:00",
+     "title": "門松づくり参加者募集",
+     "url": "https://www.city.hachimantai.lg.jp/soshiki/bunkasports/28888.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "奥州市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "薬剤師・臨床検査技師・理学療法士・歯科衛生士・看護師・病院事務を募集します(冬季日程)",
+     "url": "https://www.city.oshu.iwate.jp/iryokyoku/saiyo/2/19585.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "令和8年度奥州市医療局職員採用試験【随時日程】面接試験の合格者について（令和8年12月3日実施）",
+     "url": "https://www.city.oshu.iwate.jp/iryokyoku/saiyo/2/17812.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "奥州市職員採用試験（冬季日程）を実施します",
+     "url": "https://www.city.oshu.iwate.jp/soshiki/1/1001/3/1/10993.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "ホームページ機能を一部制限しています",
+     "url": "https://www.city.oshu.iwate.jp/zyuyo/19644.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "令和9年度奥州市市民提案型協働支援事業の提案を受け付けます（第1回）",
+     "url": "https://www.city.oshu.iwate.jp/soshiki/4/1012/4/1/19437.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "令和8年度奥州市医療局職員採用試験（随時日程）を実施しています【令和8年12月18日改定】",
+     "url": "https://www.city.oshu.iwate.jp/iryokyoku/saiyo/2/17611.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "前沢温泉保養交流館の譲渡先事業者選定に係る公募型プロポーザルの審査結果について",
+     "url": "https://www.city.oshu.iwate.jp/soshiki/6/1056/19639.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "【胆沢図書館】昭和100年記念『波うららかに、めおと日和』企画棚開催延長しました",
+     "url": "https://www.city.oshu.iwate.jp/library/oshirase/5/19535.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "奥州西学校給食センター建設事業における施工不良等に関する報告書",
+     "url": "https://www.city.oshu.iwate.jp/soshiki/14/1076/19635.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "（中学生・高校生向け）森林・林業を知る見学会を開催します",
+     "url": "https://www.city.oshu.iwate.jp/soshiki/7/1058/3/19637.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "令和8年12月16日発行分のハローワーク水沢マザーズ月間求人情報を公開します",
+     "url": "https://www.city.oshu.iwate.jp/kigyoshien/kyujinm/19625.html"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "【後藤新平記念館】後藤新平通信",
+     "url": "https://www.city.oshu.iwate.jp/shinpei/oshirase/2/1326.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "滝沢市",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "パブリックコメントを募集します（滝沢市こども計画 （素案））",
+     "url": "https://www.city.takizawa.iwate.jp/about-takizawa/joho-hasshin/koutyou-kouhou/public-comment/contents-4281"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "広報たきざわ令和8年12月号お知らせ版を掲載しました",
+     "url": "https://www.city.takizawa.iwate.jp/about-takizawa/joho-hasshin/koutyou-kouhou/kouhou-denshiban/archive-r8/p20261217173933"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "雫石町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "雫石町地域公共交通活性化協議会が「【地域公共交通優良団体 国土交通大臣表彰】」を受賞しました！",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2026121800013/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "町道御所・尾入野線 元御所橋の補修工事に伴う通行止めのお知らせ",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2026121600033/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "令和９年度 雫石町就学援助・就学奨励費について",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2026111300011/"
+    },
+    {
+     "date": "2026-09-04",
+     "fetched_at": "21:00",
+     "title": "令和７年度施策評価結果",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2026090300040/"
+    },
+    {
+     "date": "2026-03-16",
+     "fetched_at": "21:00",
+     "title": "【雫石町 スキー場情報 2026-2027】 12/18 最初から悲しいお知らせです",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2026031600017/"
+    },
+    {
+     "date": "2025-12-23",
+     "fetched_at": "21:00",
+     "title": "【道の駅雫石あねっこ】 年末年始の営業時間と『初売』のお知らせ",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2025122300034/"
+    },
+    {
+     "date": "2025-01-16",
+     "fetched_at": "21:00",
+     "title": "令和８年分確定申告相談について",
+     "url": "https://www.town.shizukuishi.iwate.jp/docs/2025011500026/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "葛巻町",
+   "new": [
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "「くずまきまち地域おこし協力隊瓦版」の発行について",
+     "url": "https://www.town.kuzumaki.lg.jp/docs/2026121500012/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "紫波町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "NEW! 旧長岡小学校体育館の今後の活用に関する意見交換会を開催します",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_3/1797579216226000/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "NEW! コンビニ交付サービス一時停止のお知らせ",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/1/1_2/17975754571579909/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "NEW! 【再生協】令和9年度以降の国の水田政策の見直しについてお知らせします",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/2/saiseikyo1/1797466739841159/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "NEW! オガール広場(管理)のお知らせ",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/soshiki4_3/soshiki4_3_1/17974941301579902/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "NEW! 12月10日に「あかちゃんぱーく」を開催しました!",
+     "url": "https://www.town.shiwa.iwate.jp/shiwasse/diary/reiwa8/1796955564225826/"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "NEW! あそびこむのあそび家を開催します!",
+     "url": "https://www.town.shiwa.iwate.jp/kiracha/event1/event2/17972954741579907/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "矢巾町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "NEW! 【緊急】「水道やはばHP」の停止について",
+     "url": "https://www.town.yahaba.iwate.jp/soshiki/suidou/kurashi/17975781241579906/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "NEW! 令和8年度地元学び塾第3弾~味噌づくり体験~の開催について",
+     "url": "https://www.town.yahaba.iwate.jp/soshiki/sangyou/noushin/1797399224225997/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "NEW! 令和9年3月2日より狂犬病予防注射に関するルールが変わります",
+     "url": "https://www.town.yahaba.iwate.jp/soshiki/jyumin/kurashi/17974849211579904/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "NEW! 【令和9年1月15日】第4回矢巾・紫波就職マッチングイベントを開催します!",
+     "url": "https://www.town.yahaba.iwate.jp/soshiki/sangyou/kankousangyou/17521946161366/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "西和賀町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "金ケ崎町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "令和8年度「新エネ大賞」を受賞",
+     "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121700030/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "胆江地区衛生センターごみ処理手数料・胆江地区広域交流センター使用料の改定について",
+     "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121100014/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "令和８年１２月１７日 行政区長配布一覧",
+     "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121600033/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "広報かねがさき 2026年12月号",
+     "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121600026/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "認定エッセンシャルサービス制度について",
+     "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121500036/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "在住外国人のみなさんへ、日本のルールを紹介します！",
+     "url": "https://www.town.kanegasaki.iwate.jp/articles/2026121500012/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "平泉町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "生活保護",
+     "url": "https://www.town.hiraizumi.iwate.jp/%e7%94%9f%e6%b4%bb%e4%bf%9d%e8%ad%b7-22156/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "年末に向けた交通事故防止のお願いについて",
+     "url": "https://www.town.hiraizumi.iwate.jp/%e5%b9%b4%e6%9c%ab%e3%81%ab%e5%90%91%e3%81%91%e3%81%9f%e4%ba%a4%e9%80%9a%e4%ba%8b%e6%95%85%e9%98%b2%e6%ad%a2%e3%81%ae%e3%81%8a%e9%a1%98%e3%81%84%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-41965/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "直接予約で宿泊料金が最大5,000円割引になる「平泉ほっと宿泊キャンペーン」を実施します",
+     "url": "https://www.town.hiraizumi.iwate.jp/%e7%9b%b4%e6%8e%a5%e4%ba%88%e7%b4%84%e3%81%a7%e5%ae%bf%e6%b3%8a%e6%96%99%e9%87%91%e3%81%8c%e6%9c%80%e5%a4%a75000%e5%86%86%e5%89%b2%e5%bc%95%e3%81%ab%e3%81%aa%e3%82%8b%e3%80%8c%e5%b9%b3%e6%b3%89-41898/"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "予算・決算",
+     "url": "https://www.town.hiraizumi.iwate.jp/%e4%ba%88%e7%ae%97%e3%83%bb%e6%b1%ba%e7%ae%97-21555/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "住田町",
+   "new": [
+    {
+     "date": "2026-12-14",
+     "fetched_at": "21:00",
+     "title": "第24回IATふるさとCM大賞にて住田町が「大賞」を受賞しました！",
+     "url": "http://www.town.sumita.iwate.jp/docs/2026121600019/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "大槌町",
+   "new": [
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "大槌町立地適正化計画の策定について",
+     "url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/462687.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "山田町",
+   "new": [
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "奨学金制度のご案内",
+     "url": "https://www.town.yamada.iwate.jp/docs/1013.html"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "最高裁判決を踏まえた生活保護費の追加支給について",
+     "url": "https://www.town.yamada.iwate.jp/docs/10842.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩泉町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "「令和８年度宮古地方ワンストップ就農相談会」のお知らせ",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026102300037/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "企業版ふるさと納税寄付金をいただきました（岩手道路開発株式会社様）",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026121600019/"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "年末年始に係るふるさと納税のお問い合わせ等について",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026102100019/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "ハローワーク週間求人情報(令和８年12月17日発行)",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026121700023/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "町営住宅に入居中の方へ（各種届出・申請）",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026120900028/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "「岩泉町空き家・空き地バンク事業に関する協定」を締結しました",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026121400053/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "中野39-2号室",
+     "url": "https://www.town.iwaizumi.lg.jp/docs/2026121500012/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "軽米町",
+   "new": [
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "交通指導員を募集しています",
+     "url": "https://www.town.karumai.iwate.jp/article/cat778/entry-basename-95.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "令和8年度軽米町町民意識調査結果の公表",
+     "url": "https://www.town.karumai.iwate.jp/article/gyosei/yorantokei/entry-basename.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "軽米町行政改革推進委員会の委員を募集します",
+     "url": "https://www.town.karumai.iwate.jp/article/gyosei/katsudokyodo/entry-basename-9.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "洋野町",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "「第３次洋野町総合計画（案）」について意見を募集します",
+     "url": "https://www.town.hirono.iwate.jp/doc/2026121100014/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "【事業者委託型】洋野町地域おこし協力隊員を募集します",
+     "url": "https://www.town.hirono.iwate.jp/doc/2026121700016/"
+    },
+    {
+     "date": "2022-05-25",
+     "fetched_at": "21:00",
+     "title": "空き家等バンク物件情報",
+     "url": "https://www.town.hirono.iwate.jp/doc/2022052500022/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "一戸町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "田野畑村",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "企業版ふるさと納税寄附金をいただきました（有限会社 差畑林業 様）",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121700023/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "交通事故抑止について",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121700030/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "道の駅たのはた営業時間の一部変更のお知らせ",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121700016/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "「やさしい日本語講座」の開催について",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121600026/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "こども性暴力防止法の施行に係る対応について",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121500029/"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "優良勤労青少年の推薦をお願いします",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121500012/"
+    },
+    {
+     "date": "2026-12-10",
+     "fetched_at": "21:00",
+     "title": "令和8年度田野畑村職員採用試験(社会人募集・年度途中採用)の第二次試験結果について",
+     "url": "http://www.vill.tanohata.iwate.jp/docs/2026121600019/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "普代村",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "21:00",
+     "title": "障がい者を対象とした会計年度任用職員を募集します",
+     "url": "https://www.vill.fudai.iwate.jp/docs/1124.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "村議会、12月定例会の開会について",
+     "url": "https://www.vill.fudai.iwate.jp/docs/1125.html"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "令和８年度 普代村物価高騰対策灯油購入費給付金のご案内",
+     "url": "https://www.vill.fudai.iwate.jp/docs/1120.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "九戸村",
+   "new": [
+    {
+     "date": "2026-12-17",
+     "fetched_at": "21:00",
+     "title": "令和９年１月運動教室開催のお知らせ",
+     "url": "https://www.vill.kunohe.iwate.jp/kurashi/shogaigaku/undoukyousitu_1gatu.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "21:00",
+     "title": "公売情報",
+     "url": "https://www.vill.kunohe.iwate.jp/docs/2893.html"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "21:00",
+     "title": "入札情報（上下水道課）九戸村浄化センター放流流量計他設備更新工事",
+     "url": "https://www.vill.kunohe.iwate.jp/docs/2915.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "野田村",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  }
+ ]
+}
