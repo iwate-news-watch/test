@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-20",
+ "first_run": false,
+ "last_fetched": "08:30",
+ "municipalities": [
+  {
+   "errors": [],
+   "name": "盛岡市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "宮古市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "大船渡市",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "北海道・三陸沖後発地震注意情報に伴う市民の皆さんの備えについて",
+     "url": "https://www.city.ofunato.iwate.jp/archive/p20260420213620"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "花巻市",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "市ホームページがつながりにくい状況になっています（12月19日）",
+     "url": "https://www.city.hanamaki.iwate.jp/shisei/kouhou/sonota/1026405.html"
+    },
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "「北海道・三陸沖後発地震注意情報」発表について",
+     "url": "https://www.city.hanamaki.iwate.jp/kurashi/anshin_anzen/bousai_saigai/1026406.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "市民語学講座「ドイツ語講座」受講者募集中です",
+     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/1017426/1019900/1026391.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "花巻駅東口ロータリーの利用についてお知らせします",
+     "url": "https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/bus_parking_airport/1022965.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "不用車両を売却します",
+     "url": "https://www.city.hanamaki.iwate.jp/business/nyusatsu_keiyaku/1019914/1000174/1012819/index.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "花巻市内21郵便局からこども食堂等へ食料品の支援をいただきました",
+     "url": "https://www.city.hanamaki.iwate.jp/kenko_iryo_fukushi/oshirase/1026401.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "議会モニター",
+     "url": "https://www.city.hanamaki.iwate.jp/shigikai/1020548/index.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "令和8年度補正予算（第7号）の概要をお知らせします",
+     "url": "https://www.city.hanamaki.iwate.jp/shisei/shisei/yosan_kessan/1008155/1026374.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "2月27日開催｜【まきまき花巻】「10th Anniversary party」を開催します",
+     "url": "https://www.city.hanamaki.iwate.jp/shisei/chiiki/1009485/1026370.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "「第69回元祖わんこそば全日本大会」が開催されます！（2月11日）",
+     "url": "https://www.city.hanamaki.iwate.jp/kanko/oshirase/1017439.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "企画展「西野コレクション・プラス展」開催のお知らせ",
+     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/yorozutetsugoro/1021503/1002110/1026396.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "令和8年度花巻市市民憲章運動推進大会",
+     "url": "https://www.city.hanamaki.iwate.jp/shisei/chiiki/1000182/1026360/1026369.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "「上手な医療機関のかかり方」で地域の医療を守り、支えましょう",
+     "url": "https://www.city.hanamaki.iwate.jp/kurashi/anshin_anzen/1000770/1026247.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "【再掲】花巻市省力化・生産性向上支援緊急対策補助金のお知らせ【申請期限：令和9年2月1日（月曜）】",
+     "url": "https://www.city.hanamaki.iwate.jp/business/sangyoshien/keieihojo/1025749.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "市民講座「女性の健康と骨盤底筋ケア講演会」のお知らせ",
+     "url": "https://www.city.hanamaki.iwate.jp/kenko_iryo_fukushi/kenkokoza_sodan/1026382.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "新花巻図書館整備事業に係る都市計画変更素案の縦覧と説明会を行います",
+     "url": "https://www.city.hanamaki.iwate.jp/shisei/shisei/keikaku/1002806/1026367.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "市民語学講座「英語講座（初級）」が開催されます",
+     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/1017426/1019900/1026377.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "令和9年花巻市大迫新春講演会を1月17日に開催します",
+     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/shogaigakushu/1019894/1017618.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "多文化共生サロン「インドネシア～インドネシアの料理を紹介します～」が開催されます",
+     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/1017426/1019900/1026378.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "産直ECサイト「ポケットマルシェ」における不正アクセスによる個人情報の漏えいについて",
+     "url": "https://www.city.hanamaki.iwate.jp/shisei/hurusatonozei/1019906/1026376.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "新堀小学校",
+     "url": "https://www.city.hanamaki.iwate.jp/kosodate_kyoiku/kyoiku/sho_chugakko/website/1001519/index.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "花巻中央広場イルミネーション「ヒカルヒロバ 2026」が開催中です",
+     "url": "https://www.city.hanamaki.iwate.jp/kurashi/koen_ryokuka/1020298/1013289.html"
+    },
+    {
+     "date": "2026-12-14",
+     "fetched_at": "08:30",
+     "title": "令和9年2月～3月より市民税・県民税申告相談受付が変わります",
+     "url": "https://www.city.hanamaki.iwate.jp/kurashi/zeikin/1019835/1026216.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "北上市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "久慈市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [
+    "https://www.city.tono.iwate.jp/rss.xml: HTTPError: 404 Client Error: Not Found for url: https://www.city.tono.lg.jp/rss.xml"
+   ],
+   "name": "遠野市",
+   "new": [],
+   "record_only": false,
+   "status": "error"
+  },
+  {
+   "errors": [],
+   "name": "一関市",
+   "new": [
+    {
+     "date": "2026-12-05",
+     "fetched_at": "08:30",
+     "title": "刊行物販売の一時停止について",
+     "url": "https://www.city.ichinoseki.iwate.jp/archive/p20261205112144"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "陸前高田市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "釜石市",
+   "new": [
+    {
+     "date": "2026-12-20",
+     "fetched_at": "08:30",
+     "title": "令和８年度年末年始火災予防特別警戒",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2026120400016/"
+    },
+    {
+     "date": "2022-12-16",
+     "fetched_at": "08:30",
+     "title": "【発表中】北海道・三陸沖後発地震注意情報",
+     "url": "https://www.city.kamaishi.iwate.jp/docs/2022122300019/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "二戸市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "八幡平市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "奥州市",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "北海道・三陸沖後発地震注意情報が発表されています",
+     "url": "https://www.city.oshu.iwate.jp/zyuyo/19655.html"
+    },
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "こども誰でも通園制度のご案内",
+     "url": "https://www.city.oshu.iwate.jp/soshiki/9/1066/15312.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "滝沢市",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "雫石町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "葛巻町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "紫波町",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "NEW! 「北海道・三陸沖後発地震注意情報」が発表されました",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/4_5/shoubou_11/17766827211901507/"
+    },
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "NEW! 令和8年度 紫波町児童生徒顕彰のお知らせ",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/5_3/5_1/1797475714225997/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "矢巾町",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "NEW! 【設置】北海道・三陸沖後発地震注意情報に伴う災害警戒本部の設置について",
+     "url": "https://www.town.yahaba.iwate.jp/kurashi/bousai/bousaijouho/1797637352225998/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "西和賀町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "金ケ崎町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "平泉町",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "令和8年12月19日（土）午前0時15分「北海道・三陸沖後発地震注意情報」の発表について",
+     "url": "https://www.town.hiraizumi.iwate.jp/%e4%bb%a4%e5%92%8c8%e5%b9%b412%e6%9c%8819%e6%97%a5%ef%bc%88%e5%9c%9f%ef%bc%89%e5%8d%88%e5%89%8d0%e6%99%8215%e5%88%86%e3%80%8c%e5%8c%97%e6%b5%b7%e9%81%93%e3%83%bb%e4%b8%89%e9%99%b8%e6%b2%96%e5%be%8c-41999/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "住田町",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "「北海道・三陸沖後発地震注意情報」が発表されました",
+     "url": "http://www.town.sumita.iwate.jp/docs/2026121900010/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "大槌町",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "「北海道・三陸沖後発地震注意情報」が発表されました",
+     "url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/460318.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "山田町",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "「北海道・三陸沖後発地震注意情報」について",
+     "url": "https://www.town.yamada.iwate.jp/docs/10853.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩泉町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "軽米町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "洋野町",
+   "new": [
+    {
+     "date": "2026-04-21",
+     "fetched_at": "08:30",
+     "title": "北海道・三陸沖後発地震注意情報の発表について",
+     "url": "https://www.town.hirono.iwate.jp/doc/2026042100018/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "一戸町",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "田野畑村",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "普代村",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "九戸村",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "野田村",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  }
+ ]
+}
